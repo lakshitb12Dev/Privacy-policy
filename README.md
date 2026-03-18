@@ -1,2 +1,11 @@
 # Privacy-policy
-this is simple challenging parkour game 2D with no extra thing
+# Privacy Policy for Game for pro  This privacy policy applies to the **Game for pro** app (herein referred to as "Application") for mobile devices that was created by the developer as an Ad Supported app. This service is intended for use "AS IS".
+## 1. Information Collection and Use The Application collects and uses information to provide a better user experience. This includes information collected by third-party services that may identify you: * **Google Play Services** * **AdMob (Google Mobile Ads)** * **GDevelop Analytics**  
+## 2. Log Data In case of an error in the Application, we collect data and information (through third-party products) on your device called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, and the time and date of your use.  
+## 3. Cookies Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory. This Application does not use these “cookies” explicitly. However, the Application may use third-party code and libraries that use “cookies” to collect information and improve their services.  
+## 4. Third-Party Access We may employ third-party companies and individuals to facilitate our Service, to provide the Service on our behalf, or to assist us in analyzing how our Service is used. These third parties have access to your information only to perform these tasks and are obligated not to disclose or use it for any other purpose.  
+## 5. Children’s Privacy These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers.  
+## 6. Changes to This Privacy Policy We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.  
+## 7. Contact Us If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at your support email.
+
+Contact on-hemantk9791@gmail.com
